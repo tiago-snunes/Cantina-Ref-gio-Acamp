@@ -1,0 +1,31 @@
+CANTINA REFÚGIO 2026 — VERSÃO PWA
+
+CONTEÚDO
+- index.html: sistema da cantina com os 181 acampantes cadastrados
+- manifest.webmanifest: identidade e configurações de instalação
+- service-worker.js: cache para funcionamento offline
+- icons/: ícones do aplicativo
+
+IMPORTANTE
+O PWA precisa ser publicado em um endereço HTTPS para que o navegador permita a instalação e o Service Worker. Não basta abrir o index.html com duplo clique.
+
+PUBLICAÇÃO GRATUITA (GitHub Pages)
+1. Extraia esta pasta.
+2. Crie um repositório no GitHub e envie os arquivos desta pasta para a raiz do repositório.
+3. No repositório, entre em Settings > Pages.
+4. Em Build and deployment, escolha Deploy from a branch; selecione a branch main e a pasta /(root); salve.
+5. Aguarde o GitHub Pages publicar e abra o endereço HTTPS informado no tablet/computador.
+6. Abra uma vez com internet para carregar o sistema.
+7. Android/Chrome: menu ⋮ > Instalar app ou Adicionar à tela inicial.
+   iPad/iPhone/Safari: Compartilhar > Adicionar à Tela de Início.
+   Windows/Edge ou Chrome: ícone Instalar na barra de endereço ou menu do navegador > Instalar.
+
+DADOS E BACKUP
+- Os registros ficam no armazenamento local do navegador (localStorage), neste aparelho e neste perfil do navegador.
+- Use sempre o mesmo navegador e não limpe os dados do site.
+- O PWA não sincroniza com outros aparelhos.
+- Faça backups pelo próprio sistema regularmente e guarde o arquivo JSON fora do navegador.
+- A publicação hospeda os arquivos do aplicativo; ela não recebe automaticamente os registros da cantina.
+
+ATUALIZAÇÕES
+Se houver uma nova versão do sistema, substitua o index.html no repositório. Se o navegador mantiver a versão antiga, feche e reabra o app após conectar à internet.
